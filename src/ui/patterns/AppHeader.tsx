@@ -30,7 +30,7 @@ interface AppHeaderProps {
   onAccount?: () => void;
 }
 
-const BRAND_NAME = "ReactTube";
+const BRAND_NAME = "Pufik Tube";
 
 /**
  * Global header for the phone and tablet shell. Search stays a global action,
