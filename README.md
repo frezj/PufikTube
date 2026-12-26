@@ -1,25 +1,156 @@
 <div align="center">
-  <img src="assets/images/pufik_splash.png" width="160" alt="Pufik, a lilac Grossspitz" />
+  <img src="assets/images/tv/app_store_icon_topshelf_1x.png" width="100%" alt="Pufik Tube, a fluffy Spitz on a blanket" />
   <h1>Pufik Tube</h1>
-  <p>A fork of <a href="https://github.com/Duell10111/ReactTube">ReactTube</a>, an ad-free YouTube client for Apple TV.</p>
+  <p>YouTube without ads for Apple TV, with my dog on it.</p>
 </div>
 
-This fork is based on ReactTube 0.6.0 and was changed in December 2026:
+This is a fork of [ReactTube](https://github.com/Duell10111/ReactTube). Pufik is my Grossspitz, so
+the app got his name and his face. It plays YouTube without ads, skips sponsored parts of videos and
+works with your YouTube account.
 
-- new name, icons, and start screen with Pufik, a lilac Grossspitz
-- **Pufik Recommend** in the Apple TV menu: only recommended videos, as a grid without an end
+What is different from ReactTube:
 
-To build it, run the workflow "Pufik Tube for Apple TV" in the Actions tab. The
-result is an unsigned `pufik-tube-tvos.ipa`. Sign and install it with a tool like
-[atvloadly](https://github.com/bitxeno/atvloadly). The bundle identifier is still
-the one of ReactTube, so it updates an installed ReactTube and keeps its data.
+- **Pufik Recommend**, a new tab in the left menu. Only recommended videos, and you can scroll
+  it forever. When YouTube has no more recommendations for you, it goes on with videos related to the
+  ones already in the list. Watched videos and Shorts are left out.
+- **Pufik on the start screen.** He looks around and falls asleep while the app loads.
+- **New icons and name** on the Apple TV home screen.
 
-All credit for the app goes to [Duell10111](https://github.com/Duell10111) and the
-ReactTube contributors. The license stays the same, [GPL-3.0](LICENSE).
+<p align="center">
+  <img src="assets/images/pufik/awake.jpg" width="19%" alt="Pufik is awake" />
+  <img src="assets/images/pufik/peeking.jpg" width="19%" alt="Pufik is peeking" />
+  <img src="assets/images/pufik/happy.jpg" width="19%" alt="Pufik is happy" />
+  <img src="assets/images/pufik/curious.jpg" width="19%" alt="Pufik is curious" />
+  <img src="assets/images/pufik/sleeping.jpg" width="19%" alt="Pufik is sleeping" />
+</p>
 
----
+## How to install it on an Apple TV
 
-The README of the original project:
+You need:
+
+- an Apple TV with tvOS 16.4 or newer
+- a computer in the same network as the Apple TV
+- an Apple ID. A free one works. Better make a separate one for this, not your main account
+
+The app is not in the App Store, so it has to be signed with your own Apple ID.
+[atvloadly](https://github.com/bitxeno/atvloadly) does this for you.
+
+1. **Install atvloadly.** For Windows take the `.exe` from its
+   [releases](https://github.com/bitxeno/atvloadly/releases). For macOS 15 or newer run
+   `brew install --cask bitxeno/tap/atvloadly`. For Linux there is a
+   [Docker image](https://github.com/bitxeno/atvloadly#docker-linuxopenwrt).
+2. **Open atvloadly.** On the same computer it is at `http://127.0.0.1:5533`.
+3. **Put the Apple TV in pairing mode.** On the TV open Settings, then Remotes and Devices,
+   then Remote App and Devices. Stay on this screen.
+4. **Pair it.** The Apple TV shows up in atvloadly. Click it, press **Start Pairing** and type
+   the PIN from the TV.
+5. **Add your Apple ID** in **Accounts**. Apple sends a code to your phone, enter it there.
+6. **Pick the app.** Go back to the home page, click your Apple TV and choose **Source**. Type
+   `frezj/PufikTube` and press **Fetch**. The file `pufik-tube-tvos.ipa` gets selected.
+7. **Press Install** and wait for "Installation Succeeded!". Pufik Tube is now on the TV.
+8. **Sign in to YouTube.** Open the app, choose **Sign in** in the left menu and scan the QR code.
+   Pufik Recommend shows up after that.
+
+You can also download the file from the [latest release](https://github.com/frezj/PufikTube/releases/latest)
+and choose it under **IPA file**. The app is the same, but atvloadly will not see new versions then.
+
+### Good to know
+
+- With a free Apple ID the signature lasts 7 days. atvloadly renews it at night, between 3 and 6,
+  when less than a day is left. The computer has to be on at that time.
+- A free Apple ID can keep 3 apps like this active at once.
+- Pufik Tube has the same bundle identifier as ReactTube. If you want both on one TV, fill in
+  **Custom bundle identifier** before you press Install, for example `com.yourname.pufiktube`.
+- For new versions press **Check for updates** in atvloadly, or turn on **Install updates
+  automatically** when you install.
+
+### If something goes wrong
+
+- **atvloadly does not see the Apple TV.** Turn off the VPN, restart the Apple TV and open the
+  pairing screen again. Both devices must be in the same network, and the firewall must let
+  atvloadly through.
+- **Apple ID login fails.** Apple sometimes blocks these logins. Try later or use another Apple ID.
+- **It stopped working after a tvOS update.** Pair the Apple TV again.
+
+## Credits
+
+The app itself is made by [Duell10111](https://github.com/Duell10111) and the ReactTube
+contributors. I only changed the things above, in December 2026, on top of ReactTube 0.6.0. The
+license is the same, [GPL-3.0](LICENSE).
+
+<details>
+<summary><b>Инструкция на русском</b></summary>
+
+## Что это
+
+Pufik Tube показывает YouTube без рекламы на Apple TV. Сделан из
+[ReactTube](https://github.com/Duell10111/ReactTube). Я поменял имя и иконки, на загрузке теперь мой
+шпиц Пуфик. И добавил в меню вкладку Pufik Recommend. Там только рекомендации, и листать их можно
+бесконечно.
+
+## Как поставить на Apple TV
+
+Понадобится:
+
+- Apple TV с tvOS 16.4 или новее
+- компьютер в одной сети с Apple TV
+- Apple ID. Подойдёт бесплатный. Лучше завести отдельный, а не брать основной
+
+В App Store приложения нет, поэтому его надо подписать своим Apple ID. Это делает
+[atvloadly](https://github.com/bitxeno/atvloadly).
+
+1. **Поставьте atvloadly.** Для Windows скачайте `.exe` из
+   [релизов](https://github.com/bitxeno/atvloadly/releases). Для macOS 15 и новее выполните
+   `brew install --cask bitxeno/tap/atvloadly`. Для Linux есть
+   [образ Docker](https://github.com/bitxeno/atvloadly#docker-linuxopenwrt).
+2. **Откройте atvloadly.** На том же компьютере это `http://127.0.0.1:5533`.
+3. **Включите на Apple TV режим сопряжения.** Настройки, потом «Пульты и устройства», потом
+   «Приложение Remote и устройства». Не закрывайте этот экран.
+4. **Свяжите их.** Apple TV появится в atvloadly. Нажмите на неё, потом **Начать сопряжение**, и
+   введите PIN с телевизора.
+5. **Добавьте Apple ID** в разделе **Аккаунты**. Apple пришлёт код на телефон, введите его там же.
+6. **Выберите приложение.** Вернитесь на главную, нажмите на свою Apple TV и выберите **Источник**.
+   Впишите `frezj/PufikTube` и нажмите **Загрузить**. Файл `pufik-tube-tvos.ipa` выберется сам.
+7. **Нажмите «Установить»** и дождитесь строки «Installation Succeeded!».
+8. **Войдите в YouTube.** Откройте приложение, в меню слева выберите **Sign in** и отсканируйте
+   QR-код. После входа появится Pufik Recommend.
+
+Можно и скачать файл из [последнего релиза](https://github.com/frezj/PufikTube/releases/latest) и
+выбрать его в **Файл IPA**. Приложение то же, но новых версий atvloadly тогда не увидит.
+
+## Что стоит знать
+
+- С бесплатным Apple ID подпись живёт 7 дней. atvloadly продлевает её ночью, с 3 до 6, когда
+  остаётся меньше дня. Компьютер в это время должен быть включён.
+- На бесплатном Apple ID одновременно работают 3 таких приложения.
+- Идентификатор у Pufik Tube такой же, как у ReactTube. Если нужны оба, до установки заполните
+  **Свой идентификатор пакета**, например `com.yourname.pufiktube`.
+- За новыми версиями нажимайте **Проверить обновления** в atvloadly или включите при установке
+  **Устанавливать обновления автоматически**.
+
+## Если не получается
+
+- **atvloadly не видит Apple TV.** Выключите VPN, перезапустите Apple TV и снова откройте экран
+  сопряжения. Устройства должны быть в одной сети, и файрвол должен пропускать atvloadly.
+- **Не пускает в Apple ID.** Apple иногда блокирует такие входы. Попробуйте позже или с другим
+  Apple ID.
+- **Сломалось после обновления tvOS.** Свяжите Apple TV заново.
+
+</details>
+
+<details>
+<summary><b>Build it yourself</b></summary>
+
+Fork the repository and run the workflow "Pufik Tube for Apple TV" in the Actions tab. Put a tag like
+`pufik-v2` in the first field and the file goes to a release with this tag. If the usual Macs are
+busy, choose `macos-26-intel`. It is slower, my build took 55 minutes.
+
+The result is an unsigned `pufik-tube-tvos.ipa`.
+
+</details>
+
+<details>
+<summary><b>Original ReactTube README</b></summary>
 
 <div align="center">
   <img src="assets/icon-512-maskable.png" width="120" alt="ReactTube icon" />
@@ -204,3 +335,5 @@ Related issue: [#49](https://github.com/Duell10111/ReactTube/issues/49)
 >
 > Any trademark, service mark, trade name, or other intellectual property rights used in the
 > ReactTube project are owned by the respective owners.
+
+</details>
