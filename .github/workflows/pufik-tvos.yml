@@ -6,6 +6,14 @@ on:
         description: Release to attach the IPA to, for example pufik-v1 (created if missing, empty uploads an Actions artifact only)
         type: string
         default: ""
+      runner:
+        description: Mac to build on (arm64 runners are often busy, Intel ones have their own queue)
+        type: choice
+        options:
+          - macos-latest
+          - macos-26-intel
+          - macos-15-intel
+        default: macos-latest
 
 permissions:
   contents: write
@@ -13,7 +21,7 @@ permissions:
 jobs:
   tvos:
     name: Build tvOS (unsigned)
-    runs-on: macos-latest
+    runs-on: ${{ inputs.runner }}
     steps:
       - name: Checkout repository
         uses: actions/checkout@v5
