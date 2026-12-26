@@ -119,6 +119,7 @@ export function getPrimaryDestinationByRoute(
 
 export type TVRailDestinationKey =
   | "home"
+  | "recommendations"
   | "search"
   | "subscriptions"
   | "history"
@@ -148,6 +149,14 @@ const tvRailDestinations: readonly TVRailDestination[] = [
     icon: "home",
     placement: "top",
     availability: "always",
+  },
+  {
+    key: "recommendations",
+    labelKey: "navigation.recommendations",
+    icon: "pets",
+    placement: "top",
+    // Without an account the home feed of the TV client is empty.
+    availability: "account",
   },
   {
     key: "search",
