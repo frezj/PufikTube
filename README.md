@@ -1,4 +1,27 @@
 <div align="center">
+  <img src="assets/images/pufik_splash.png" width="160" alt="Pufik, a lilac Grossspitz" />
+  <h1>Pufik Tube</h1>
+  <p>A fork of <a href="https://github.com/Duell10111/ReactTube">ReactTube</a>, an ad-free YouTube client for Apple TV.</p>
+</div>
+
+This fork is based on ReactTube 0.6.0 and was changed in December 2026:
+
+- new name, icons, and start screen with Pufik, a lilac Grossspitz
+- **Pufik Recommend** in the Apple TV menu: only recommended videos, as a grid without an end
+
+To build it, run the workflow "Pufik Tube for Apple TV" in the Actions tab. The
+result is an unsigned `pufik-tube-tvos.ipa`. Sign and install it with a tool like
+[atvloadly](https://github.com/bitxeno/atvloadly). The bundle identifier is still
+the one of ReactTube, so it updates an installed ReactTube and keeps its data.
+
+All credit for the app goes to [Duell10111](https://github.com/Duell10111) and the
+ReactTube contributors. The license stays the same, [GPL-3.0](LICENSE).
+
+---
+
+The README of the original project:
+
+<div align="center">
   <img src="assets/icon-512-maskable.png" width="120" alt="ReactTube icon" />
   <h1>ReactTube</h1>
   <p>An ad-free YouTube client for Apple TV, Android TV, phones, tablets, and Apple Watch.</p>

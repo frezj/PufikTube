@@ -16,8 +16,8 @@
         "usesNonExemptEncryption": false
       },
       "infoPlist": {
-        "CFBundleDisplayName": "ReactTube",
-        "CFBundleSpokenName": "React Tube",
+        "CFBundleDisplayName": "Pufik Tube",
+        "CFBundleSpokenName": "Pufik Tube",
         "UIBackgroundModes": [
           "audio"
         ],
@@ -66,7 +66,7 @@
         "expo-splash-screen",
         {
           "backgroundColor": "#0F0F0F",
-          "image": "./assets/images/ios_icon.png",
+          "image": "./assets/images/pufik_splash.png",
           "imageWidth": 200
         }
       ],
