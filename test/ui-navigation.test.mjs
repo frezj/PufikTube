@@ -78,6 +78,16 @@ test("keeps every TV destination reachable in both account states", () => {
   );
 });
 
+test("puts the recommendations next to home for signed in users", () => {
+  const signedIn = getTVRailDestinations(true).map(({key}) => key);
+
+  assert.equal(signedIn.indexOf("recommendations"), 1);
+  // The TV client has no recommendations without an account.
+  assert.ok(
+    !getTVRailDestinations(false).some(({key}) => key === "recommendations"),
+  );
+});
+
 test("keeps the bottom navigation on every touch layout", () => {
   // A tablet adapts through content density, not through a second navigation
   // pattern, so the destinations sit in the same place on every touch device.
