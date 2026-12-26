@@ -13,6 +13,7 @@ export const en = {
   "common.loading": "Loading",
   "common.more": "More",
   "navigation.home": "Home",
+  "navigation.recommendations": "Pufik Recommend",
   "navigation.search": "Search",
   "navigation.subscriptions": "Subscriptions",
   "navigation.library": "Library",
@@ -101,12 +102,12 @@ export const en = {
   "settings.siri": "Siri",
   "settings.siri.playback": "Play music with Siri",
   "settings.siri.playback.hint":
-    "Say “Hey Siri, play … in ReactTube”. ReactTube searches YouTube Music and starts playback, also in the background.",
+    "Say “Hey Siri, play … in Pufik Tube”. Pufik Tube searches YouTube Music and starts playback, also in the background.",
   "settings.siri.donations": "Share playback with Siri",
   "settings.siri.donations.hint":
-    "Tells Siri which songs you play, so it recognizes ReactTube more reliably and can suggest them. This stays on your device.",
+    "Tells Siri which songs you play, so it recognizes Pufik Tube more reliably and can suggest them. This stays on your device.",
   "settings.siri.denied":
-    "Siri access is turned off for ReactTube. You can allow it in the iOS Settings.",
+    "Siri access is turned off for Pufik Tube. You can allow it in the iOS Settings.",
   "you.account": "Account",
   "you.signedIn": "You are signed in",
   "you.signedOut.title": "Not signed in",
@@ -357,10 +358,10 @@ export const en = {
     "Playlists sent to the Watch appear here.",
   "watchLibrary.noSnapshot.title": "No data from the Watch yet",
   "watchLibrary.noSnapshot.message":
-    "Open ReactTube on your Apple Watch so it can report its library.",
+    "Open Pufik Tube on your Apple Watch so it can report its library.",
   "watchLibrary.unavailable.title": "Watch app not installed",
   "watchLibrary.unavailable.message":
-    "Install ReactTube on your Apple Watch to manage it from here.",
+    "Install Pufik Tube on your Apple Watch to manage it from here.",
   "watchLibrary.action.deleteDownload": "Delete from Watch",
   "watchLibrary.action.cancelDownload": "Cancel download",
   "watchLibrary.action.deletePlaylistDownloads":
@@ -383,7 +384,7 @@ export const en = {
   "watchLibrary.state.pending":
     "Runs once the Watch app is active · sent {time}",
   "watchLibrary.state.stale":
-    "No answer from the Watch since {time}. Open ReactTube on your Watch.",
+    "No answer from the Watch since {time}. Open Pufik Tube on your Watch.",
   "watchLibrary.state.applied": "Done · waiting for an update from the Watch",
   "watchLibrary.state.failed": "Failed",
   "watchLibrary.state.failedWithReason": "Failed: {reason}",

@@ -15,6 +15,7 @@ export const de = {
   "common.loading": "Wird geladen",
   "common.more": "Mehr",
   "navigation.home": "Start",
+  "navigation.recommendations": "Pufik Recommend",
   "navigation.search": "Suche",
   "navigation.subscriptions": "Abos",
   "navigation.library": "Mediathek",
@@ -104,12 +105,12 @@ export const de = {
   "settings.siri": "Siri",
   "settings.siri.playback": "Musik mit Siri abspielen",
   "settings.siri.playback.hint":
-    "Sag „Hey Siri, spiele … in ReactTube“. ReactTube sucht auf YouTube Music und startet die Wiedergabe, auch im Hintergrund.",
+    "Sag „Hey Siri, spiele … in Pufik Tube“. Pufik Tube sucht auf YouTube Music und startet die Wiedergabe, auch im Hintergrund.",
   "settings.siri.donations": "Wiedergabe an Siri melden",
   "settings.siri.donations.hint":
-    "Teilt Siri mit, welche Songs du hörst, damit Siri ReactTube zuverlässiger erkennt und Songs vorschlagen kann. Bleibt auf deinem Gerät.",
+    "Teilt Siri mit, welche Songs du hörst, damit Siri Pufik Tube zuverlässiger erkennt und Songs vorschlagen kann. Bleibt auf deinem Gerät.",
   "settings.siri.denied":
-    "Siri ist für ReactTube ausgeschaltet. Du kannst es in den iOS-Einstellungen erlauben.",
+    "Siri ist für Pufik Tube ausgeschaltet. Du kannst es in den iOS-Einstellungen erlauben.",
   "you.account": "Konto",
   "you.signedIn": "Du bist angemeldet",
   "you.signedOut.title": "Nicht angemeldet",
@@ -367,10 +368,10 @@ export const de = {
     "An die Uhr gesendete Playlists erscheinen hier.",
   "watchLibrary.noSnapshot.title": "Noch keine Daten von der Uhr",
   "watchLibrary.noSnapshot.message":
-    "Öffne ReactTube auf deiner Apple Watch, damit sie ihren Bestand melden kann.",
+    "Öffne Pufik Tube auf deiner Apple Watch, damit sie ihren Bestand melden kann.",
   "watchLibrary.unavailable.title": "Watch-App nicht installiert",
   "watchLibrary.unavailable.message":
-    "Installiere ReactTube auf deiner Apple Watch, um sie von hier aus zu verwalten.",
+    "Installiere Pufik Tube auf deiner Apple Watch, um sie von hier aus zu verwalten.",
   "watchLibrary.action.deleteDownload": "Von der Uhr löschen",
   "watchLibrary.action.cancelDownload": "Download abbrechen",
   "watchLibrary.action.deletePlaylistDownloads":
@@ -393,7 +394,7 @@ export const de = {
   "watchLibrary.state.pending":
     "Wird ausgeführt, sobald die Watch-App aktiv ist · gesendet {time}",
   "watchLibrary.state.stale":
-    "Keine Antwort der Uhr seit {time}. Öffne ReactTube auf deiner Uhr.",
+    "Keine Antwort der Uhr seit {time}. Öffne Pufik Tube auf deiner Uhr.",
   "watchLibrary.state.applied": "Erledigt · warte auf Aktualisierung der Uhr",
   "watchLibrary.state.failed": "Fehlgeschlagen",
   "watchLibrary.state.failedWithReason": "Fehlgeschlagen: {reason}",
