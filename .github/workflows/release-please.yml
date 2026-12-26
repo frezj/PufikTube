@@ -7,6 +7,8 @@ on:
 
 jobs:
   release-please:
+    # Releases of the original project; the fork has its own workflow.
+    if: github.repository == 'Duell10111/ReactTube'
     permissions:
       contents: write
       pull-requests: write

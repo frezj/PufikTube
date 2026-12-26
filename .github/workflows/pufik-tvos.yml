@@ -1,0 +1,31 @@
+name: Pufik Tube for Apple TV
+on:
+  workflow_dispatch:
+    inputs:
+      release-tag:
+        description: Release to attach the IPA to, for example pufik-v1 (created if missing, empty uploads an Actions artifact only)
+        type: string
+        default: ""
+
+permissions:
+  contents: write
+
+jobs:
+  tvos:
+    name: Build tvOS (unsigned)
+    runs-on: macos-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v5
+      - name: Set up Xcode
+        uses: maxim-lobanov/setup-xcode@v1
+        with:
+          xcode-version: latest-stable
+      # "tvos" in the file name is what the atvloadly source filter looks for.
+      - name: Archive tvOS
+        uses: ./.github/actions/apple-archive
+        with:
+          is-tv: "true"
+          siri-enabled: "false"
+          artifact-name: pufik-tube-tvos
+          release-tag: ${{ inputs.release-tag }}
