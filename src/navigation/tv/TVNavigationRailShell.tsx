@@ -42,6 +42,7 @@ const COLLAPSE_DELAY = 50;
 
 const railRouteNames: Record<TVRailDestinationKey, string> = {
   home: "HomeFeed",
+  recommendations: "RecommendationsScreen",
   search: "Search",
   subscriptions: "SubscriptionScreen",
   history: "HistoryScreen",
